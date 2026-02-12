@@ -4,7 +4,7 @@ import os
 import re
 from difflib import get_close_matches
 
-load_dotenv()
+
 
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 
