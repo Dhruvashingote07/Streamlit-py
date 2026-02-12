@@ -3,7 +3,6 @@ import requests
 import os
 import re
 from difflib import get_close_matches
-from dotenv import load_dotenv
 
 load_dotenv()
 
