@@ -1,12 +1,10 @@
 import streamlit as st
 import requests
-import os
 import re
 from difflib import get_close_matches
+import streamlit as st
+secret_key = st.secrets["STREAMLIT_SECRET_KEY"]
 
-
-
-OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 
 # -------------------------------
 # Spell Checker Class
@@ -1550,7 +1548,7 @@ if prompt:
     url = "https://openrouter.ai/api/v1/chat/completions"
     
     headers = {
-        "Authorization": f"Bearer {OPENROUTER_API_KEY}",
+        "Authorization": f"Bearer {secret_key}",
         "Content-Type": "application/json",
         "HTTP-Referer": "http://localhost:8501",
         "X-Title": "LM Arena",
